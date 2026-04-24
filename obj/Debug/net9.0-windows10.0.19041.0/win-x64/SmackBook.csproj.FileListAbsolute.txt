@@ -1,0 +1,17 @@
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.AssemblyInfoInputs.cache
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.AssemblyInfo.cs
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.csproj.CoreCompileInputs.cache
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.exe
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.deps.json
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.runtimeconfig.json
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.dll
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.pdb
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\Microsoft.Windows.SDK.NET.dll
+C:\Users\unrovl\source\smackbook\bin\Debug\net9.0-windows10.0.19041.0\win-x64\WinRT.Runtime.dll
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.csproj.Up2Date
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.dll
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\refint\SmackBook.dll
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.pdb
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\SmackBook.genruntimeconfig.cache
+C:\Users\unrovl\source\smackbook\obj\Debug\net9.0-windows10.0.19041.0\win-x64\ref\SmackBook.dll
